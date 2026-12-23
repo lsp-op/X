@@ -39,3 +39,9 @@ DOMAIN,goemby.etflix.lol
 
 # paul_电报服
 DOMAIN,cf.imetyou.top
+
+# UHDNow
+DOMAIN,v1.uhdnow.com
+DOMAIN,v1.uhdgo.com
+DOMAIN,v1-vod1.uhdnow.com
+DOMAIN,v1-vod2.uhdnow.com
